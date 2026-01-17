@@ -1,0 +1,32 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.app-bg {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  min-height: 100vh;
+}
+
+.weather-card {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 20px;
+}
+
+.weather-icon {
+  width: 100px;
+  height: 100px;
+}
+
+.forecast-card {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 12px;
+  padding: 8px;
+  margin: 5px;
+  color: #fff;
+}
+
+.forecast-card img {
+  width: 40px;
+}
